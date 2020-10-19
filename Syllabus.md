@@ -52,7 +52,8 @@ PC:
 
 ## January 18: Martin Luther King day
 
-## January 21: Let's go get data from the WWW!
+## January 20: Let's go get (and check) data from the WWW!
 - see class markdown lecture (01)
+- see class video lecture (01)
 
-## January 23: 
+## January 22: 
