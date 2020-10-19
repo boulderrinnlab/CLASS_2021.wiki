@@ -53,21 +53,26 @@ PC:
 ## January 18: Martin Luther King day
 
 ## January 20: Let's go get (and check) data from the WWW!
+
 -*- see class markdown lecture (01)
+
 -*- ?????? see class video lecture (01)??????
 
 ## January 22: Let's GIT to #!BASH-ing Data
 - Connect and set up Git 
 - Here we will start to get metadata from ENCODE and play with it using
 - AWK, GREP and other BASH commands
+
 -*- see class markdown lecture (02)
 
 ## January 25: Moving from bash to R 
 - basics of importing and manipulating data in R
 - let's use some real data to play!
+
 -*- see class markdown lecture (03)
 
 ## January 27: Making a design file -- preparing to run over 1,0000 ChIP-seq datasets! 
+
 -*- see class markdown lecture (04)
 
 
