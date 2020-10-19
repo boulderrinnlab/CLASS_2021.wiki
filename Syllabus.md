@@ -56,4 +56,8 @@ PC:
 - see class markdown lecture (01)
 - see class video lecture (01)
 
-## January 22: 
+## January 22: Let's GIT to #!BASH-ing Data
+- Connect and set up Git 
+- Here we will start to get metadata from ENCODE and play with it using
+- AWK, GREP and other BASH commands
+
