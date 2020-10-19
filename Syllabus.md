@@ -71,7 +71,7 @@ PC:
 
 -*- see class markdown lecture (03)
 
-## January 27: Making a design file -- preparing to run over 1,0000 ChIP-seq datasets! 
+## January 27: Making a design file -- preparing to run over 1,000 ChIP-seq datasets! 
 
 -*- see class markdown lecture (04)
 
