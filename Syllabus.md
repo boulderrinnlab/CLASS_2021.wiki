@@ -46,37 +46,109 @@ PC:
 - Download [here](https://slack.com/downloads/)
 - Sign up for the class slack [here](https://join.slack.com/t/bchm5631/shared_invite/enQtOTA3MDc5NzU4NDIyLWYyNDFjNmE4ZjM1NGZmOTcyYjMzMDgyOTY1MDUxODAzNTZmYmIyNzBhOTAyMmUzZTkxMjNhZGQ4ZDg5YjQwM2Q)
 
-## January 15: Data Reproducibility lecture[]
-
-- Markdown types, example markdown lecture
+## January 15: Data Reproducibility [lecture] 
+- Exploring all the data in ENCODE
+-*- 01_encode.Rmd
 
 ## January 18: Martin Luther King day
 
-## January 20: Let's go get (and check) data from the WWW!
+## January 20: #!bin/bashing data
+-*- 02_bashing_data.Rmd
 
--*- see class markdown lecture (01)
-
--*- ?????? see class video lecture (01)??????
-
-## January 22: Let's GIT to #!BASH-ing Data
-- Connect and set up Git 
-- Here we will start to get metadata from ENCODE and play with it using
-- AWK, GREP and other BASH commands
-
--*- see class markdown lecture (02)
-
-## January 25: Moving from bash to R 
-- basics of importing and manipulating data in R
-- let's use some real data to play!
-
--*- see class markdown lecture (03)
-
-## January 27: Making a design file -- preparing to run over 1,000 ChIP-seq datasets! 
-
--*- see class markdown lecture (04)
+## January 22: Welcome to FIJI lecture by Jon and Matt [ lecture ]
 
 
-## January 29: 
+## January 25: Git, got it good!
+-*- 03_git.Rmd
+
+## January 27: Fiji-viz R Studio
+-*- 04_R-eading_in_files.Rmd
+
+
+## January 29: Creating a design file -- bashing R.
+-*- 05_design_file.Rmd
+
+## February 1: Flowing forward with Nextflow [ lecture ]
+-install nextflow
+
+## February 3: Nextflow set up, slurm and run!
+-*- 06_nextflow.Rmd
+
+## February 5: Looking under the hood of Nextflow [ lecture ]
+- debugging nextflow run
+
+## February 8: Visualization of Data
+- Igv, UCSC file formats.
+
+## February 10: Group presentations of ChiP-seq analyses.
+
+## February 12: Explore larger pre-cooked data set
+
+## February 15: Iranges and Granges
+-*- 07_Granges.Rmd
+
+## February 17
+
+## February 19
+
+## February 22
+
+## February 24
+
+## February 26
+
+## March 1
+
+## March 3
+
+## March 5
+
+## March 8
+
+## March 10
+
+## March 12
+
+## March 15
+
+## March 17
+
+## March 19
+
+SPRING BREAK?
+
+## March 29
+
+## March 31
+
+## April 2
+
+## April 5
+
+## April 7
+
+## April 9
+
+## April 12
+
+## April 14
+
+## April 16
+
+## April 19
+
+## April 21
+
+## April 23
+
+## April 26
+
+## April 28
+
+END
+
+
+
 
 
 
