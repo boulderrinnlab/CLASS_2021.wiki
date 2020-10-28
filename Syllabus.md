@@ -1,6 +1,8 @@
-## January 11: Introduction lecture[ ]
+## January 15: Introduction lecture[ ]
 
-## January 13: Let's get started moving into the terminal and tools we will need.
+## January 18: MLK day
+
+## January 20: Let's get started moving into the terminal and tools we will need.
 
 First we will install the following tools.
 ### Terminals:
@@ -46,54 +48,50 @@ PC:
 - Download [here](https://slack.com/downloads/)
 - Sign up for the class slack [here](https://join.slack.com/t/bchm5631/shared_invite/enQtOTA3MDc5NzU4NDIyLWYyNDFjNmE4ZjM1NGZmOTcyYjMzMDgyOTY1MDUxODAzNTZmYmIyNzBhOTAyMmUzZTkxMjNhZGQ4ZDg5YjQwM2Q)
 
-## January 15: Data Reproducibility [lecture] 
-- Exploring all the data in ENCODE
--*- 01_encode.Rmd
-
-## January 18: Martin Luther King day
-
-## January 20: #!bin/bashing data
--*- 02_bashing_data.Rmd
 
 ## January 22: Welcome to FIJI lecture by Jon and Matt [ lecture ]
 
 
-## January 25: Git, got it good!
+## January 25: Data Reproducibility [lecture] 
+- Exploring all the data in ENCODE
+-*- 01_encode.Rmd
+
+## January 27: #!bin/bashing data
+-*- 02_bashing_data.Rmd
+
+
+## January 29: Git, got it good!
 -*- 03_git.Rmd
 
-## January 27: Fiji-viz R Studio
+## February 1: Zhiping ENCODE guest lecture
+
+## February 3: Fiji-viz R Studio
 -*- 04_R-eading_in_files.Rmd
 
 
-## January 29: Creating a design file -- bashing R.
+## February 5: Creating a design file -- bashing R.
 -*- 05_design_file.Rmd
 
-## February 1: Flowing forward with Nextflow [ lecture ]
+## February 8: Flowing forward with Nextflow [ lecture ]
 -install nextflow
 
-## February 3: Nextflow set up, slurm and run!
+## February 10: Nextflow set up, slurm and run!
 -*- 06_nextflow.Rmd
 
-## February 5: Looking under the hood of Nextflow [ lecture ]
+## February 12: Looking under the hood of Nextflow [ lecture ]
 - debugging nextflow run
 
-## February 8: Visualization of Data
+## February 15: Visualization of Data
 - Igv, UCSC file formats.
 
-## February 10: Group presentations of ChiP-seq analyses.
+## February 17: Wellness Day
 
-## February 12: Explore larger pre-cooked data set
+## February 19: Student presentations of data
 
-## February 15: Iranges and Granges
+## February 22: Explore larger pre-cooked data set
+
+## February 24: Iranges and Granges
 -*- 07_Granges.Rmd
-
-## February 17
-
-## February 19
-
-## February 22
-
-## February 24
 
 ## February 26
 
@@ -115,9 +113,13 @@ PC:
 
 ## March 19
 
-SPRING BREAK?
+## March 22
 
-## March 29
+## March 24: wellness day 2 (for this class)
+
+## March 26:
+
+## March 29:
 
 ## March 31
 
