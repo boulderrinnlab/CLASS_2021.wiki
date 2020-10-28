@@ -93,21 +93,29 @@ PC:
 ## February 24: Iranges and Granges
 -*- 07_Granges.Rmd
 
-## February 26
+## February 26: From DNA protein structure to meta-analyses [ Lecture ]
+-brainstorm analyses students are interested in performing.
 
-## March 1
+## March 1: ExploRing Data in R part I (Defining Consensus Peaks)
+-*- 08_consensus_peaks.Rmd
 
-## March 3
+## March 3: ExploRing Data in R part II
+-*- 09_intersecting_features_peak_characteristics
 
-## March 5
+## March 5: Intuitive statistical principles [ Lecture ]
 
-## March 8
+## March 8: Applying statistics to our data set part I (global clustering, promter_feature_profile_plots)
+-*- 10_statistical_significance_of_feature_overlaps
+-read Class, Mele and Kelley papers
 
-## March 10
+## March 10: Applying statistics to our data set part II (lncRNA -vs- mRNA promoters).
+-*- 11_permuations_fisher_exact.
 
-## March 12
+## March 12: Class Paper discussion and outline.
+-Class, Mele and Kelley et al paper discussion.
 
-## March 15
+## March 15: ExploRing Repeat Features 
+-*- 12_repeats 
 
 ## March 17
 
