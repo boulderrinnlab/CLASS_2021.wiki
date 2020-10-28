@@ -123,27 +123,27 @@ ExploRing Data in R part II
 -*- 13_plotting.Rmd
 
 ## March 19: Binding versus Expression
--*- 14_binding_vs_expression
+-*- 14_binding_vs_expression.Rmd
 
 ## March 22: ExploRing Repeat Features 
--*- 15_repeats 
+-*- 15_repeats.Rmd 
 
 ## March 24: wellness day 2 (for this class)
 
 ## March 26: Defining reservoirs
--*- 16_reservoirs
+-*- 16_reservoirs.Rmd
 
 ## March 29: Reservoir binding properties
--*- 17_resevoir_properties
+-*- 17_resevoir_properties.Rmd
 
 ## March 31: Reservoir comparison to k562
--*- 18_resevoir_compare
+-*- 18_resevoir_compare.Rmd
 
 ## April 2: Reservoir Nascent RNA
--*- 19_resevoir_nascent
+-*- 19_resevoir_nascent.Rmd
 
 ## April 5: Reservoir Chromatin 
--*- 20_resevoir_chromatin.
+-*- 20_resevoir_chromatin.Rmd
 
 ## April 7: Class regroup data presentations -- further analyses -- 
 
