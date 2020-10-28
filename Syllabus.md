@@ -136,31 +136,39 @@ ExploRing Data in R part II
 ## March 29: Reservoir binding properties
 -*- 17_resevoir_properties
 
-## March 31:
+## March 31: Reservoir comparison to k562
+-*- 18_resevoir_compare
 
-## April 2
+## April 2: Reservoir Nascent RNA
+-*- 19_resevoir_nascent
 
-## April 5
+## April 5: Reservoir Chromatin 
+-*- 20_resevoir_chromatin.
 
-## April 7
+## April 7: Class regroup data presentations -- further analyses -- 
 
-## April 9
+## April 9: Visualization [lecture ]
+- outline figures for paper.
 
-## April 12
+## April 12: Analysis and figures I
+-*- .RMD FREESTYLE
 
-## April 14
+## April 14: Analysis and figures II
+-*- .RMD FREESTYLE
 
-## April 16
+## April 16: Analysis and figures III
+-*- .RMD FREESTYLE
 
-## April 19
+## April 19: Paper writing [ lecture ]
+-start writing paper with current results
 
-## April 21
+## April 21: Put paper together I
 
-## April 23
+## April 23: Put paper together II
 
-## April 26
+## April 26: Put paper together III
 
-## April 28
+## April 28: Regroup clean up git and finalize paper plans!
 
 END
 
