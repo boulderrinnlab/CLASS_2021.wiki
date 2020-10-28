@@ -99,37 +99,44 @@ PC:
 ## March 1: ExploRing Data in R part I (Defining Consensus Peaks)
 -*- 08_consensus_peaks.Rmd
 
-## March 3: ExploRing Data in R part II
--*- 09_intersecting_features_peak_characteristics
+
+## March 3: Plotting in R part I.
+-*- 09_plotting.Rmd
+
+
+ExploRing Data in R part II
+-*- 10_intersecting_features_peak_characteristics.Rmd
 
 ## March 5: Intuitive statistical principles [ Lecture ]
 
-## March 8: Applying statistics to our data set part I (global clustering, promter_feature_profile_plots)
--*- 10_statistical_significance_of_feature_overlaps
+## March 8: Applying statistics to our data part I (global clustering, promter_feature_profile_plots)
+-*- 11_statistical_significance_of_feature_overlaps.Rmd
 -read Class, Mele and Kelley papers
 
-## March 10: Applying statistics to our data set part II (lncRNA -vs- mRNA promoters).
--*- 11_permuations_fisher_exact.
+## March 12: Applying statistics to our data set part II (lncRNA -vs- mRNA promoters).
+-*- 12_permuations_fisher_exact.Rmd
 
-## March 12: Class Paper discussion and outline.
+## March 15: Class Paper discussion and outline.
 -Class, Mele and Kelley et al paper discussion.
 
-## March 15: ExploRing Repeat Features 
--*- 12_repeats 
+## March 17: Plotting in R part II.
+-*- 13_plotting.Rmd
 
-## March 17
+## March 19: Binding versus Expression
+-*- 14_binding_vs_expression
 
-## March 19
-
-## March 22
+## March 22: ExploRing Repeat Features 
+-*- 15_repeats 
 
 ## March 24: wellness day 2 (for this class)
 
-## March 26:
+## March 26: Defining reservoirs
+-*- 16_reservoirs
 
-## March 29:
+## March 29: Reservoir binding properties
+-*- 17_resevoir_properties
 
-## March 31
+## March 31:
 
 ## April 2
 
