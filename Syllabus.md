@@ -58,14 +58,14 @@ PC:
 
 ## January 25: Data Reproducibility [lecture] 
 - Exploring all the data in ENCODE
--*- 01_encode.Rmd
+-*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode_portal.Rmd)
 
 ## January 27: #!bin/bashing data
--*- 02_bashing_data.Rmd
+-*- [02_bashing_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bashing_data.Rmd)
 
 
 ## January 29: Git, got it good!
--*- 03_git.Rmd
+-*- [03_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
 ## February 1: Zhiping ENCODE guest lecture
 
