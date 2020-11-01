@@ -1,4 +1,8 @@
-## January 15: Introduction lecture[ ]
+## January 15: Class Overview and resources.
+
+[Introduction lecture Video](https://youtu.be/c8oD-jXWl8g)
+
+[Introduction lecture slides](https://www.dropbox.com/s/e9og1k8xpnt2xaz/Introduction_lecture.pdf?dl=0)
 
 ## January 18: MLK day
 
