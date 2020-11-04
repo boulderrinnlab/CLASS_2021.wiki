@@ -26,8 +26,6 @@ Exploring Encode Portal Video
 Let's download data from ENCODE portal!
 [01_endode.Rmd Video]( )
 
-Link to 01_endode.Rmd file
-
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
 ## January 27: #!bin/bashing data
