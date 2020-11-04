@@ -1,7 +1,9 @@
 ## January 15: Class Overview and resources.
 
+Course Introduction, overview and inquiry based objectives:
 [Introduction lecture Video](https://youtu.be/c8oD-jXWl8g)
 
+Lecture slides:
 [Introduction lecture slides](https://www.dropbox.com/s/e9og1k8xpnt2xaz/Introduction_lecture.pdf?dl=0)
 
 ## January 18: MLK day
@@ -12,12 +14,19 @@
 
 ## January 25: Encode history and access
 
+Historical overview of ENCODE Video
 [Encode Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
+
+Historical overview of ENCODE slides
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
+Exploring Encode Portal Video
 [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
 
+Let's download data from ENCODE portal!
 [01_endode.Rmd Video]( )
+
+Link to 01_endode.Rmd file
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode_portal.Rmd)
 
