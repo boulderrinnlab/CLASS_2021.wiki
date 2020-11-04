@@ -6,58 +6,19 @@
 
 ## January 18: MLK day
 
-## January 20: Let's get started moving into the terminal and tools we will need.
+## January 20: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
 
-First we will install the following tools.
-### Terminals:
+## January 22: Welcome to FIJI lecture by Jon and Matt [ lecture ] .  ()
 
-Mac: 
-- preferred: [iterm2](https://iterm2.com/)
-- alternate: [Mac Terminal](https://support.apple.com/guide/terminal/welcome/mac)
+## January 25: Encode history and access
 
-PC: 
-- preferred: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) -- Ubuntu 18.04
-- alternate: [Git Bash](https://gitforwindows.org/)
+[Encode Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
+[Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
-### SSH Client:
+[Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
 
-Mac:
-- iterm will work for this!
+[01_endode.Rmd Video]( )
 
-PC:
-- preferred: [putty](https://www.putty.org/)
-
-
-### FTP Client:
-
-Mac:
-- preferred: [FileZilla](https://filezilla-project.org/)
-- alternate: [Cyberduck](https://cyberduck.io/)
-
-PC:
-- preferred: [FileZilla](https://filezilla-project.org/)
-
-### Text Editor:
-
-- preferred: [Atom](https://atom.io/)
-- alternate: [Sublime](https://www.sublimetext.com/)
-
-### Github:
-
-- Sign up for an account at [github.com](https://github.com/)
-- You can get lots of deals with the [GitHub student pack](https://education.github.com/pack)
-
-### Slack:
-
-- Download [here](https://slack.com/downloads/)
-- Sign up for the class slack [here](https://join.slack.com/t/bchm5631/shared_invite/enQtOTA3MDc5NzU4NDIyLWYyNDFjNmE4ZjM1NGZmOTcyYjMzMDgyOTY1MDUxODAzNTZmYmIyNzBhOTAyMmUzZTkxMjNhZGQ4ZDg5YjQwM2Q)
-
-
-## January 22: Welcome to FIJI lecture by Jon and Matt [ lecture ]
-
-
-## January 25: Data Reproducibility [lecture] 
-- Exploring all the data in ENCODE
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode_portal.Rmd)
 
 ## January 27: #!bin/bashing data
