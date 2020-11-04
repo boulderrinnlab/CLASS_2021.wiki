@@ -24,7 +24,7 @@ Exploring Encode Portal Video
 [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
 
 Let's download data from ENCODE portal!
-[01_endode.Rmd Video]( )
+[01_endode.Rmd Video] . ( )
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
