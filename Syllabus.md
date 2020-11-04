@@ -28,7 +28,7 @@ Let's download data from ENCODE portal!
 
 Link to 01_endode.Rmd file
 
--*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode_portal.Rmd)
+-*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
 ## January 27: #!bin/bashing data
 -*- [02_bashing_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bashing_data.Rmd)
