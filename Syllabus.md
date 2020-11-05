@@ -40,13 +40,13 @@ What is git bash and git bash background
 
 [Video of git lecture]()
 
-Lecture slides
+
 
 [lecture slides]()
 
-Video run through of 03_get_git.Rmd
 
-[Video run through of 03_get_git]()
+
+[Video run through of 03_get_git.Rmd]()
 
 -*- [03_get_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
