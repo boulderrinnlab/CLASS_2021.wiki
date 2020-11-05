@@ -37,11 +37,15 @@ Part III: Let's download data from ENCODE portal!
 ### January 29: Git, got it good!
 
 What is git bash and git bash background
+
 [Video of git lecture]()
+
 Lecture slides
+
 [lecture slides]()
 
 Video run through of 03_get_git.Rmd
+
 [Video run through of 03_get_git]()
 
 -*- [03_get_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
