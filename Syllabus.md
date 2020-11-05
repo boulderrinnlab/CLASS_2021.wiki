@@ -21,10 +21,12 @@ Part I: Historical overview of ENCODE Video
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
 
+
 Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
 
 
 Part III: Let's download data from ENCODE portal!
+
 [01_endode.Rmd Video](https://www.youtube.com/watch?v=myQ3unhZ09I)
 
 
