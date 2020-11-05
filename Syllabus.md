@@ -38,11 +38,12 @@ Part III: Let's download data from ENCODE portal!
 
 [Video run through of 03_get_git]()
 
--*- [03_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
+-*- [03_get_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
 ### February 1: Zhiping ENCODE guest lecture
 
 ## February 3: Fiji-viz R Studio
+
 -*- 04_R-eading_in_files.Rmd
 
 
