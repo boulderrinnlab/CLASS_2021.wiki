@@ -43,15 +43,15 @@ Part III: Let's download data from ENCODE portal!
 
 What is git bash and git bash background
 
-[Video of git lecture]()
+[Video of git lecture].()
 
 
 
-[lecture slides]()
+[lecture slides].()
 
 
 
-[Video run through of 03_get_git.Rmd]()
+[Video run through of 03_get_git.Rmd].()
 
 -*- [03_get_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
