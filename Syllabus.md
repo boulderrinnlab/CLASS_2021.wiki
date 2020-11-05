@@ -17,14 +17,16 @@ Lecture slides:
 Part I: Historical overview of ENCODE Video
 [Encode Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
 
-Historical overview of ENCODE slides
+
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
-Part II: Exploring Encode Portal Video
-[Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
+
+Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
+
 
 Part III: Let's download data from ENCODE portal!
 [01_endode.Rmd Video](https://www.youtube.com/watch?v=myQ3unhZ09I)
+
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
