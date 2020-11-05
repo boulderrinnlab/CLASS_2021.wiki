@@ -29,10 +29,15 @@ Part III: Let's download data from ENCODE portal!
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
 ### January 27: #!bin/bashing data
+
+[Video run through of 02_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
+
 -*- [02_bashing_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bashing_data.Rmd)
 
-
 ### January 29: Git, got it good!
+
+[Video run through of 03_get_git]()
+
 -*- [03_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
 ### February 1: Zhiping ENCODE guest lecture
