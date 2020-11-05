@@ -15,6 +15,7 @@ Lecture slides:
 ### January 25: Encode history and access
 
 Part I: Historical overview of ENCODE Video
+
 [Encode Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
 
 
