@@ -29,7 +29,7 @@ Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5
 
 Part III: Let's download data from ENCODE portal!
 
-[01_endode.Rmd Video](https://www.youtube.com/watch?v=myQ3unhZ09I)
+[Video run through of 01_endode.Rmd](https://www.youtube.com/watch?v=myQ3unhZ09I)
 
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
