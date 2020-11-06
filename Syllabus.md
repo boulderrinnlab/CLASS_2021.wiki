@@ -34,7 +34,7 @@ Part III: Let's download data from ENCODE portal!
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
-### January 27: #!bin/bashing data
+### January 27: #!bin_bash_in_data
 
 [Video run through of 02_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
 
