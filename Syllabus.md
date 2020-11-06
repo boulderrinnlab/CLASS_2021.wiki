@@ -10,13 +10,14 @@ Lecture slides:
 
 ### January 20: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
 
-### January 22: Welcome to FIJI lecture by Jon and Matt [ lecture ] .  ()
+### January 22: [Welcome to FIJI lecture by Jon and Matt]  .  ()
 
 ### January 25: Encode history and access
 
 Part I: Historical overview of ENCODE Video
 
-[Encode Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
+
+[Encode Historical overview Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
 
 
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
