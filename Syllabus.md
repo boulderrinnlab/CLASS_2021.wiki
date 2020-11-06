@@ -51,7 +51,8 @@ What is git bash and git bash background
 
 
 
-[Video run through of 03_get_git.Rmd].()
+[Video run through of 03_get_git.Rmd](https://youtu.be/CRW1WTUjST4)
+
 
 -*- [03_get_git.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/03_git_to_bash.Rmd)
 
