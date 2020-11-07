@@ -77,6 +77,8 @@ What is git bash and git bash background
 
 -*- [download pre-cooked "util folder" and place in current working directory](https://www.dropbox.com/sh/2nzdi8znzu0i23r/AADtR-MP9QNXLpP4r82y0PwOa?dl=0)
 
+--- /Shares/rinn_class/data/CLASS_2021/students/util
+
 
 -*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
 
