@@ -67,7 +67,7 @@ What is git bash and git bash background
 
 -- https://fiji-viz.colorado.edu/
 
-[Overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
+[Video overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
  
 
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
