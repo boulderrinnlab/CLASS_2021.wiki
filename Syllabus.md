@@ -66,11 +66,15 @@ What is git bash and git bash background
 -- https://fiji-viz.colorado.edu/
 
 [Short overview of R Studio]. ()
+ 
 
--*- 04_R-eading_in_files.Rmd
+[Video run through of 04_R-eading_in_files.Rmd]. ()
 
 
-## February 5: Creating a design file -- bashing R.
+-*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
+
+
+## February 5: Creating a design file -- bash & R.
 -*- 05_design_file.Rmd
 
 ## February 8: Flowing forward with Nextflow [ lecture ]
