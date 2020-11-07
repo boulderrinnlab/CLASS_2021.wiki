@@ -75,6 +75,8 @@ What is git bash and git bash background
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
 --- place these files in /Shares/rinn_class/data/CLASS_2021/students/data
 
+-*- [download pre-cooked "util folder" and place in current working directory](https://www.dropbox.com/sh/2nzdi8znzu0i23r/AADtR-MP9QNXLpP4r82y0PwOa?dl=0)
+
 
 -*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
 
