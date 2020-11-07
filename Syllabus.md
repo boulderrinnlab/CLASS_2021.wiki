@@ -61,6 +61,8 @@ What is git bash and git bash background
 
 ## February 3: Fiji-viz R Studio
 
+[Download VPN to connect with fiji-viz -- and instructions](https://oit.colorado.edu/services/network-internet-services/vpn/help/cisco-vpn)
+
 [link to Fiji R-viz](https://fiji-viz.colorado.edu/)
 
 -- https://fiji-viz.colorado.edu/
