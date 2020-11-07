@@ -40,7 +40,7 @@ Part III: Let's download data from ENCODE portal!
 
 -*- [02_bashing_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bashing_data.Rmd)
 
-### January 29: Git, got it good!
+### January 29: Git, got it, good!
 
 What is git bash and git bash background
 
