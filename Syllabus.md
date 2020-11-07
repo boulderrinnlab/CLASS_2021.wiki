@@ -62,6 +62,7 @@ What is git bash and git bash background
 ## February 3: Fiji-viz R Studio
 
 [link to Fiji R-viz](https://fiji-viz.colorado.edu/)
+
 -- https://fiji-viz.colorado.edu/
 
 [Short overview of R Studio]. ()
