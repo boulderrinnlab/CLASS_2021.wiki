@@ -78,7 +78,7 @@ What is git bash and git bash background
 
 --- /Shares/rinn_class/data/CLASS_2021/students/util
 
-[Video run through of 04_R-eading_in_files.Rmd]. ()
+[Video run through of 04_R-eading_in_files.Rmd](https://youtu.be/t6gWxkRRc-o)
 
 
 -*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
