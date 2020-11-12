@@ -38,7 +38,7 @@ Part III: Let's download data from ENCODE portal!
 
 [Video run through of 02_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
 
--*- [02_bash_in_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bashing_data.Rmd)
+-*- [02_bash_in_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bash_in_data.Rmd)
 
 ### January 29: Git, got it, good!
 
