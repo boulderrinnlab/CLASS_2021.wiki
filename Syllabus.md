@@ -74,9 +74,6 @@ What is git bash and git bash background
 
 --- place these files in /Shares/rinn_class/data/CLASS_2021/students/data
 
--*- [download pre-cooked "util folder" and place in current working directory](https://www.dropbox.com/sh/2nzdi8znzu0i23r/AADtR-MP9QNXLpP4r82y0PwOa?dl=0)
-
---- /Shares/rinn_class/data/CLASS_2021/students/util
 
 [Video run through of 04_R-eading_in_files.Rmd](https://youtu.be/t6gWxkRRc-o)
 
@@ -84,19 +81,23 @@ What is git bash and git bash background
 -*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
 
 
-## February 5: Creating a design file -- bash & R.
--*- 05_design_file.Rmd
+## February 5: Flowing forward with Nextflow [ lecture ]
 
-## February 8: Flowing forward with Nextflow [ lecture ]
--install nextflow
 
-## February 10: Nextflow set up, slurm and run!
--*- 06_nextflow.Rmd
+-*- [05_nextflow_install_$PATH_trial-design.Rmd] .()
 
-## February 12: Looking under the hood of Nextflow [ lecture ]
-- debugging nextflow run
 
-## February 15: Visualization of Data
+## February 8: [Exploring the Pipeline and output files] . (lecture)
+
+-*- [06_nextflow_run.sh.Rmd] .()
+
+
+## February 10: Debugging/exploring the run 
+
+
+## February 12: Visualization of Data
+
+## February 15: Exploring the data more
 - Igv, UCSC file formats.
 
 ## February 17: Wellness Day
