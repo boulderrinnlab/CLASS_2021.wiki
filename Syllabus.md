@@ -87,12 +87,13 @@ What is git bash and git bash background
 -*- [05_nextflow_install_$PATH_trial-design.Rmd] .()
 
 
-## February 8: [Exploring the Pipeline and output files] . (lecture)
+## February 8: RUN 
 
 -*- [06_nextflow_run.sh.Rmd] .()
 
 
-## February 10: Debugging/exploring the run 
+## February 10: [Exploring the Pipeline and output files] . (lecture)
+-Debugging/exploring the run 
 
 
 ## February 12: Visualization of Data
