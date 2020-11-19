@@ -10,7 +10,7 @@ Lecture slides:
 
 ### January 20: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
 
-### January 22: [Welcome to FIJI lecture by Jon and Matt]  .  ()
+### January 22: [Welcome to FIJI lecture by Jon and Matt].()
 
 ### January 25: Encode history and access
 
@@ -85,7 +85,7 @@ What is git bash and git bash background
 ## February 5: Flowing forward with Nextflow [ lecture ]
 
 
--*- [05_nextflow_install_$PATH_trial-design.Rmd] .()
+-*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/05_nextflow_install_%24PATH_trial-design.Rmd)
 
 
 ## February 8: RUN 
@@ -108,13 +108,13 @@ What is git bash and git bash background
 
 ## February 22: Explore larger pre-cooked data set
 
-## February 24: Iranges and Granges
--*- 07_Granges.Rmd
+## February 24: ExploRing the data in R part I.
+-*- 07_initial_analysis.Rmd
 
 ## February 26: From DNA protein structure to meta-analyses [ Lecture ]
 -brainstorm analyses students are interested in performing.
 
-## March 1: ExploRing Data in R part I (Defining Consensus Peaks)
+## March 1: ExploRing Data in R part II (Defining Consensus Peaks)
 -*- 08_consensus_peaks.Rmd
 
 
@@ -122,7 +122,7 @@ What is git bash and git bash background
 -*- 09_plotting.Rmd
 
 
-ExploRing Data in R part II
+ExploRing Data in R part III
 -*- 10_intersecting_features_peak_characteristics.Rmd
 
 ## March 5: Intuitive statistical principles [ Lecture ]
