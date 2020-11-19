@@ -44,11 +44,12 @@ Part III: Let's download data from ENCODE portal!
 
 What is git bash and git bash background
 
-[Video of git lecture].()
+
+[Video of git lecture](https://youtu.be/EB7A69BnQ6s)
 
 
 
-[lecture slides].()
+[presentation slides](https://www.dropbox.com/s/9kd4e0pp9imja20/2021_git_intro_lecture.pdf?dl=0)
 
 
 
