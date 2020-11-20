@@ -85,6 +85,9 @@ What is git bash and git bash background
 ## February 5: Flowing forward with Nextflow [ lecture ]
 
 
+[video overview of 05_nextflow_.Rmd].()
+
+
 -*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/05_nextflow_install_%24PATH_trial-design.Rmd)
 
 
@@ -93,7 +96,12 @@ What is git bash and git bash background
 -*- [06_nextflow_run.sh.Rmd] .()
 
 
-## February 10: [Exploring the Pipeline and output files] . (lecture)
+## February 10: [VIDEO: Exploring the Pipeline and output files] . (lecture)
+
+
+[SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
+
+
 -Debugging/exploring the run 
 
 
