@@ -99,20 +99,25 @@ What is git bash and git bash background
 -*- [06_nextflow_run.sh.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise)
 
 
-## February 10: [VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . (lecture)
+## February 10: Exploring and visualization of NF-CORE Chipseq pipeline.
+
+
+[VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . ()
 
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
 
--Debugging/exploring the run 
 
 
-## February 12: Visualization of Data
+
+## February 12: Debugging, exploring new run results.
+
 
 ## February 15: Exploring the data more in UCSC
 
-[Video overview of UCSC Genome Browser] . ()
+
+[Video overview of UCSC Genome Browser - basics to custom tracks] . ()
 
 
 -*- [07_peak_file_formatting_for_UCSC.Rmd] . ()
@@ -123,6 +128,8 @@ What is git bash and git bash background
 ## February 19: Student presentations of data
 
 ## February 22: Explore larger pre-cooked data set
+
+-?- R code for design file?
 
 ## February 24: ExploRing the data in R part I.
 
