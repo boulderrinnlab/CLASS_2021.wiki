@@ -91,12 +91,12 @@ What is git bash and git bash background
 -*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/05_nextflow_install_%24PATH_trial-design.Rmd)
 
 
-## February 8: RUN 
+## February 8: Fresh Nextflow Run for your favorite DBP. 
 
--*- [06_nextflow_run.sh.Rmd] .()
+-*- [06_nextflow_run.sh.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise)
 
 
-## February 10: [VIDEO: Exploring the Pipeline and output files] . (lecture)
+## February 10: [VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . (lecture)
 
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
@@ -107,8 +107,13 @@ What is git bash and git bash background
 
 ## February 12: Visualization of Data
 
-## February 15: Exploring the data more
-- Igv, UCSC file formats.
+## February 15: Exploring the data more in UCSC
+
+[Video overview of UCSC Genome Browser] . ()
+
+
+-*- [07_peak_file_formatting_for_UCSC.Rmd] . ()
+
 
 ## February 17: Wellness Day
 
@@ -117,21 +122,30 @@ What is git bash and git bash background
 ## February 22: Explore larger pre-cooked data set
 
 ## February 24: ExploRing the data in R part I.
--*- 07_initial_analysis.Rmd
 
-## February 26: From DNA protein structure to meta-analyses [ Lecture ]
+
+-*- [08_initial_analysis.Rmd]. ()
+
+
+## February 26: From DNA protein structure to meta-analyses 
+
+
+[ Class video of protein structure to meta-analyses]. ()
+
+[Class slides].()
+
 -brainstorm analyses students are interested in performing.
 
 ## March 1: ExploRing Data in R part II (Defining Consensus Peaks)
--*- 08_consensus_peaks.Rmd
+-*- 09_consensus_peaks.Rmd
 
 
 ## March 3: Plotting in R part I.
--*- 09_plotting.Rmd
+-*- 10_plotting.Rmd
 
 
 ExploRing Data in R part III
--*- 10_intersecting_features_peak_characteristics.Rmd
+-*- 11_intersecting_features_peak_characteristics.Rmd
 
 ## March 5: Intuitive statistical principles [ Lecture ]
 
