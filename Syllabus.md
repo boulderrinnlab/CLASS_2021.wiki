@@ -69,6 +69,9 @@ What is git bash and git bash background
 -- https://fiji-viz.colorado.edu/
 
 [Video overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
+
+
+[Video introduction to R].()
  
 
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
@@ -82,7 +85,7 @@ What is git bash and git bash background
 -*- [04_R-eading_in_files.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/04_reading_in_files.Rmd)
 
 
-## February 5: Flowing forward with Nextflow [ lecture ]
+## February 5: Flowing forward with Nextflow
 
 
 [video overview of 05_nextflow_.Rmd].()
