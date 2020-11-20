@@ -113,10 +113,12 @@ What is git bash and git bash background
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
 
+[Video IGV Visualization of NF-Core ChiPseq pipeline].()
 
 
 
-## February 12: Debugging, exploring new run results.
+## February 12: Visualizing, debugging, exploring new run results.
+
 
 
 ## February 15: Exploring the data more in UCSC
