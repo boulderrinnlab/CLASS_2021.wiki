@@ -127,7 +127,7 @@ What is git bash and git bash background
 [Video overview of UCSC Genome Browser - basics to custom tracks] . ()
 
 
--*- [07_peak_file_formatting_for_UCSC.Rmd] . ()
+-*- [07_07_UCSC_formating.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/07_UCSC_formating.Rmd)
 
 
 ## February 17: Wellness Day
