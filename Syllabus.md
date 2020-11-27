@@ -136,48 +136,76 @@ What is git bash and git bash background
 
 ## February 22: Explore larger pre-cooked data set
 
--?- R code for design file?
+[Video introduction toRanges, Iranges and Granges] . (MS)
+
+[Slides introduction toRanges, Iranges and Granges] . (MS)
+
+
+[Video overview of 08]. (MS)
+-*- 08_Intro_R.Rmd 
 
 ## February 24: ExploRing the data in R part I.
 
-
--*- [08_initial_analysis.Rmd]. ()
-
-
-## February 26: From DNA protein structure to meta-analyses 
+[Video overview of 09]. (JR)
+-*- 09_genomic_peak_properties.
+- general characterization and clustering.
 
 
-[ Class video of protein structure to meta-analyses]. ()
+## February 26: 
+
+
+[ Class video DNA binding proteins, their motifs and meta-properties]. (JR)
 
 [Class slides].()
 
 -brainstorm analyses students are interested in performing.
 
-## March 1: ExploRing Data in R part II (Defining Consensus Peaks)
--*- 09_consensus_peaks.Rmd
+## March 1: ExploRing Data in R part II : getting meta
+
+[video overview 10]. (MS)
+-*- 10_meta_plots.Rmd
 
 
 ## March 3: Plotting in R part I.
--*- 10_plotting.Rmd
+
+[Video overview of 11].(JR)
+-*- 11_plotting.Rmd
 
 
 ExploRing Data in R part III
--*- 11_intersecting_features_peak_characteristics.Rmd
+[video overview 12]. (JR)
+-*- 12_intersecting_features_peak_characteristics.Rmd
+-lncRNA mRNA, expression
 
-## March 5: Intuitive statistical principles [ Lecture ]
 
-## March 8: Applying statistics to our data part I (global clustering, promter_feature_profile_plots)
--*- 11_statistical_significance_of_feature_overlaps.Rmd
+## March 5: [Intuitive statistical principles].(MS)
 -read Class, Mele and Kelley papers
 
-## March 12: Applying statistics to our data set part II (lncRNA -vs- mRNA promoters).
--*- 12_permuations_fisher_exact.Rmd
 
-## March 15: Class Paper discussion and outline.
+## March 8: Applying statistics to our data part I (global clustering, promter_feature_profile_plots)
+
+[overview of 13].(MS)
+-*- 13_Stats_in_feature_overlaps.Rmd
+
+
+## March 12: Class Paper discussion and outline.
 -Class, Mele and Kelley et al paper discussion.
 
-## March 17: Plotting in R part II.
--*- 13_plotting.Rmd
+## March 15: Plotting in R part II.
+-*- 14_practical plots for our studies.Rmd
+
+
+## March 17: RNA sequencing intro and analysis
+
+[Video overview Nextflow RNA Seq & where is the data]. ()
+
+[Slides overview Nextflow RNA Seq & where is the data]. ()
+
+[Video overview RNA seq & Differential Expression ]. ()
+
+[Slides overview RNA seq & Differential Expression ]. ()
+
+-*- 15_RNAseq_basics.Rmd
 
 ## March 19: Binding versus Expression
 -*- 14_binding_vs_expression.Rmd
