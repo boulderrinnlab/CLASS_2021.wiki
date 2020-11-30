@@ -140,9 +140,8 @@ What is git bash and git bash background
 
 [Slides introduction toRanges, Iranges and Granges] . (MS)
 
-
-[Video overview of 08]. (MS)
--*- 08_Intro_R.Rmd 
+[Video overview of 08]. (JR)
+-*- [08_R_functions_consensus_peaks]. (JR) 
 
 ## February 24: ExploRing the data in R part I.
 
