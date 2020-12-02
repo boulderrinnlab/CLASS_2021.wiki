@@ -174,7 +174,7 @@ What is git bash and git bash background
 ExploRing Data in R part III
 [video overview 12]. (JR)
 -*- 12_intersecting_features_peak_characteristics.Rmd
--lncRNA mRNA, expression
+-lncRNA mRNA features
 
 
 ## March 5: [Intuitive statistical principles].(MS)
@@ -204,6 +204,7 @@ ExploRing Data in R part III
 
 [Slides overview RNA seq & Differential Expression ]. ()
 
+[Video overview RNAseq_basics.Rmd] .()
 -*- 15_RNAseq_basics.Rmd
 
 ## March 19: Binding versus Expression
