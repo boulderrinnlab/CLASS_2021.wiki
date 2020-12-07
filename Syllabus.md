@@ -136,59 +136,77 @@ What is git bash and git bash background
 
 ## February 22: Explore larger pre-cooked data set
 
-[Video introduction toRanges, Iranges and Granges] . (MS)
-
-[Slides introduction toRanges, Iranges and Granges] . (MS)
-
 [Video overview of 08]. (JR)
+
+
 -*- [08_R_functions_consensus_peaks]. (JR) 
+
 
 ## February 24: ExploRing the data in R part I.
 
-[Video overview of 09]. (JR)
--*- 09_genomic_peak_properties.
-- general characterization and clustering.
+[Video introduction toRanges, Iranges and Granges] . (MS)
+
+[Slides introduction to Ranges, Iranges and Granges] . (MS)
+
+[Video overview of 09_Ranges.Rmd]. (JR)
+
+-*- 09_Introduction_gencode_GenomicRanges.
+
+Read these papers for March 3rd class:
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
 
-## February 26: 
+## February 26: Exploring Data in R part II
+
+[Video overview of 10_Ranges.Rmd]. (JR)
+
+-*- 10_our_data_ranges.Rmd
 
 
-[ Class video DNA binding proteins, their motifs and meta-properties]. (JR)
+## March 1: What exactly are all of these DBPs?
+
+[Class video DNA binding proteins, their motifs and meta-properties]. (JR)
 
 [Class slides].()
 
--brainstorm analyses students are interested in performing.
-
-## March 1: ExploRing Data in R part II : getting meta
-
-[video overview 10]. (MS)
--*- 10_meta_plots.Rmd
+Class discussion of Mele and Kelley papers above as spring board to brainstorm analyses for class -- and get used to Meta analyses.
 
 
 ## March 3: Plotting in R part I.
 
-[Video overview of 11].(JR)
+[Video overview of 11_plotting.Rmd].(JR)
+
 -*- 11_plotting.Rmd
 
 
-ExploRing Data in R part III
+## March 5: ExploRing Data in R part III.
+
 [video overview 12]. (JR)
--*- 12_intersecting_features_peak_characteristics.Rmd
--lncRNA mRNA features
+
+-*- 12_Global_analyses.Rmd
+-clustering etc
 
 
-## March 5: [Intuitive statistical principles].(MS)
--read Class, Mele and Kelley papers
+## March 8: ExploRing Data in R part IV : getting meta
+
+[video overview 13]. (MS)
+
+-*- 13_meta_plots.Rmd
+- promoter profile plots
 
 
-## March 8: Applying statistics to our data part I (global clustering, promter_feature_profile_plots)
+## March 12: Intuitive statistical principles
 
-[overview of 13].(MS)
+[Video overview of intuitive statistical principles].(MS)
+
+[SLides:].(Video overview of intuitive statistical principles)
+
+[Video overview of 13.Rmd].(MS)
 -*- 13_Stats_in_feature_overlaps.Rmd
 
-
-## March 12: Class Paper discussion and outline.
--Class, Mele and Kelley et al paper discussion.
 
 ## March 15: Plotting in R part II.
 -*- 14_practical plots for our studies.Rmd
