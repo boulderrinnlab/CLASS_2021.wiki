@@ -101,7 +101,7 @@ What is git bash and git bash background
 
 ## February 8: Fresh Nextflow Run for your favorite DBP. 
 
--*- [06_nextflow_run.sh.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise)
+-*- [06_run.sh_exeRcise.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise.Rmd)
 
 
 ## February 10: Exploring and visualization of NF-CORE Chipseq pipeline.
@@ -113,7 +113,7 @@ What is git bash and git bash background
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
 
-[Video IGV Visualization of NF-Core ChiPseq pipeline].()
+[Video IGV Visualization of NF-Core ChiPseq output files].()
 
 
 
