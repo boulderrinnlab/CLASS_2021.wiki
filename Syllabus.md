@@ -139,20 +139,23 @@ What is git bash and git bash background
 [Video overview of 08]. (JR)
 
 
--*- [08_R_functions_consensus_peaks]. (JR) 
+-*- [08_R_functions_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2021/blob/main/08_R_functions_consensus_peaks.Rmd)
 
 
 ## February 24: ExploRing the data in R part I.
 
-[Video introduction toRanges, Iranges and Granges] . (MS)
+[Video overview of 09_1_Iranges_Granges_intro.Rmd] . (JR)
 
-[Slides introduction to Ranges, Iranges and Granges] . (MS)
 
-[Video overview of 09_Ranges.Rmd]. (JR)
+-*- [09_1_Iranges_Granges_intro.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_1_Iranges_Granges_intro.Rmd)
 
--*- 09_Introduction_gencode_GenomicRanges.
+[Video overview of 09_2_Genomic_features_as_ranges.Rmd] . (JR)
 
-Read these papers for March 3rd class:
+
+-*- [09_2_Genomic_features_as_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_2_Genome_features_as_ranges.Rmd)
+
+
+*** Please read these papers for March 3rd class ***
 
 [Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
 
@@ -163,7 +166,7 @@ Read these papers for March 3rd class:
 
 [Video overview of 10_Ranges.Rmd]. (JR)
 
--*- 10_our_data_ranges.Rmd
+-*- [10_our_data_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/10_our_data_ranges.Rmd)
 
 
 ## March 1: What exactly are all of these DBPs?
