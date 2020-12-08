@@ -10,7 +10,7 @@ Lecture slides:
 
 ### January 20: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
 
-### January 22: [Welcome to FIJI lecture by Jon and Matt].()
+### January 22: Welcome to FIJI lecture by Jon and Matt
 
 ### January 25: Encode history and access
 
@@ -71,9 +71,9 @@ What is git bash and git bash background
 [Video overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
 
 
-[Video introduction to R].()
+[Video introduction to R].(MS)
 
-[Slides introduction to R].()
+[Slides introduction to R].(MS)
  
 
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
@@ -89,11 +89,11 @@ What is git bash and git bash background
 
 ## February 5: Flowing forward with Nextflow
 
-[Video introduction to Nextflow].()
+[Video introduction to Nextflow].(MS)
 
-[Slides introduction to Nextflow].()
+[Slides introduction to Nextflow].(MS)
 
-[video overview of 05_nextflow_.Rmd].()
+[video overview of 05_nextflow_install_$PATH_trial-design.Rmd].(JR - Done)
 
 
 -*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/05_nextflow_install_%24PATH_trial-design.Rmd)
@@ -101,19 +101,21 @@ What is git bash and git bash background
 
 ## February 8: Fresh Nextflow Run for your favorite DBP. 
 
+[video overview of 06_run.sh_exeRcise.Rmd].(JR - Done)
+
 -*- [06_run.sh_exeRcise.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise.Rmd)
 
 
 ## February 10: Exploring and visualization of NF-CORE Chipseq pipeline.
 
 
-[VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . ()
+[VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . (JR - Done)
 
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
 
-[Video IGV Visualization of NF-Core ChiPseq output files].()
+[Video IGV Visualization of NF-Core ChiPseq output files].(JR - Done)
 
 
 
@@ -124,7 +126,7 @@ What is git bash and git bash background
 ## February 15: Exploring the data more in UCSC
 
 
-[Video overview of UCSC Genome Browser - basics to custom tracks] . ()
+[Video overview of UCSC Genome Browser - basics to custom tracks] . (JR - Done)
 
 
 -*- [07_UCSC_formating.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/07_UCSC_formating.Rmd)
@@ -136,7 +138,7 @@ What is git bash and git bash background
 
 ## February 22: Explore larger pre-cooked data set
 
-[Video overview of 08]. (JR)
+[Video overview of 08_R_functions_consensus_peaks]. (JR - Done)
 
 
 -*- [08_R_functions_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2021/blob/main/08_R_functions_consensus_peaks.Rmd)
