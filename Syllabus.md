@@ -73,7 +73,8 @@ What is git bash and git bash background
 
 [Video introduction to R].(MS)
 
-[Slides introduction to R].(MS)
+
+[Slides introduction to R](https://www.dropbox.com/s/ttsvgw56le1uyya/Introduction%20to%20R.pdf?dl=0)
  
 
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
@@ -91,7 +92,9 @@ What is git bash and git bash background
 
 [Video introduction to Nextflow].(MS)
 
-[Slides introduction to Nextflow].(MS)
+
+[Slides introduction to Nextflow](https://www.dropbox.com/s/ccu4ulfycxe9ksr/Introduction%20to%20Nextflow.pdf?dl=0)
+
 
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd].(JR - Done)
 
