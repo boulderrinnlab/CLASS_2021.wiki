@@ -205,7 +205,7 @@ Class discussion of Mele and Kelley papers above as spring board to brainstorm a
 
 ## March 12: Intuitive statistical principles
 
-[Video overview of intuitive statistical principles].(MS)
+[Video overview of intuitive statistical principles].(JR)
 
 [SLides:].(Video overview of intuitive statistical principles)
 
