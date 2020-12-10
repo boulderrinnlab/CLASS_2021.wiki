@@ -71,7 +71,7 @@ What is git bash and git bash background
 [Video overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
 
 
-[Video introduction to R].(MS)
+[Video introduction to R](https://youtu.be/_p2pAzCefAY)
 
 
 [Slides introduction to R](https://www.dropbox.com/s/ttsvgw56le1uyya/Introduction%20to%20R.pdf?dl=0)
@@ -90,13 +90,13 @@ What is git bash and git bash background
 
 ## February 5: Flowing forward with Nextflow
 
-[Video introduction to Nextflow].(MS)
+[Video introduction to Nextflow](https://youtu.be/Ess2hwYEzHQ)
 
 
 [Slides introduction to Nextflow](https://www.dropbox.com/s/ccu4ulfycxe9ksr/Introduction%20to%20Nextflow.pdf?dl=0)
 
 
-[video overview of 05_nextflow_install_$PATH_trial-design.Rmd].(JR - Done)
+[video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
 
 -*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/05_nextflow_install_%24PATH_trial-design.Rmd)
@@ -104,7 +104,7 @@ What is git bash and git bash background
 
 ## February 8: Fresh Nextflow Run for your favorite DBP. 
 
-[video overview of 06_run.sh_exeRcise.Rmd].(JR - Done)
+Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
 
 -*- [06_run.sh_exeRcise.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/06_run.sh_exeRcise.Rmd)
 
@@ -112,14 +112,13 @@ What is git bash and git bash background
 ## February 10: Exploring and visualization of NF-CORE Chipseq pipeline.
 
 
-[VIDEO: Exploring and visualization of NF-CORE_Chipseq output files] . (JR - Done)
+[VIDEO: Exploring the Pipeline and output files](https://youtu.be/PNKxacY7JoU)
 
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
 
-[Video IGV Visualization of NF-Core ChiPseq output files].(JR - Done)
-
+[Video IGV Visualization of NF-Core ChiPseq output files](https://youtu.be/faFIh351JHQ)
 
 
 ## February 12: Visualizing, debugging, exploring new run results.
@@ -129,7 +128,7 @@ What is git bash and git bash background
 ## February 15: Exploring the data more in UCSC
 
 
-[Video overview of UCSC Genome Browser - basics to custom tracks] . (JR - Done)
+[Video overview of UCSC Genome Browser - basics to custom tracks](https://youtu.be/8wQbAvVCunA)
 
 
 -*- [07_UCSC_formating.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/07_UCSC_formating.Rmd)
