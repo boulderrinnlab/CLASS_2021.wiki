@@ -140,7 +140,8 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## February 22: Explore larger pre-cooked data set
 
-[Video overview of 08_R_functions_consensus_peaks]. (JR - Done)
+
+[Video overview of 08_R_functions_consensus_peaks](https://youtu.be/gV1UGCQAKwk)
 
 
 -*- [08_R_functions_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2021/blob/main/08_R_functions_consensus_peaks.Rmd)
