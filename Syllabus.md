@@ -176,9 +176,9 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## March 1: What exactly are all of these DBPs?
 
-[Class video DNA binding proteins, their motifs and meta-properties]. (JR)
+[Class video DNA binding proteins, their motifs and meta-properties](https://youtu.be/_FzdTR57TsI)
 
-[Class slides].()
+[Class slides](https://www.dropbox.com/s/a8oo6bn2o93jxe2/14_2_slides_dbp_meta_analysis.pdf?dl=0)
 
 Class discussion of Mele and Kelley papers above as spring board to brainstorm analyses for class -- and get used to Meta analyses.
 
