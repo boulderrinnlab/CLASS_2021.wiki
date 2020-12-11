@@ -169,7 +169,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## February 26: Exploring Data in R part II
 
-[Video overview of 10_Ranges.Rmd]. (JR)
+[Video overview of 10_Ranges.Rmd](https://youtu.be/Tr5rfiwUog8)
 
 -*- [10_our_data_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/10_our_data_ranges.Rmd)
 
