@@ -149,12 +149,12 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## February 24: ExploRing the data in R part I.
 
-[Video overview of 09_1_Iranges_Granges_intro.Rmd] . (JR)
+[Video overview of 09_1_Iranges_Granges_intro.Rmd](https://youtu.be/lYfREGaJC00)
 
 
 -*- [09_1_Iranges_Granges_intro.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_1_Iranges_Granges_intro.Rmd)
 
-[Video overview of 09_2_Genomic_features_as_ranges.Rmd] . (JR)
+[Video overview of 09_2_Genomic_features_as_ranges.Rmd].(JR)
 
 
 -*- [09_2_Genomic_features_as_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_2_Genome_features_as_ranges.Rmd)
