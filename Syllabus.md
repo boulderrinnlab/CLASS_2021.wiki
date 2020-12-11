@@ -154,7 +154,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*- [09_1_Iranges_Granges_intro.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_1_Iranges_Granges_intro.Rmd)
 
-[Video overview of 09_2_Genomic_features_as_ranges.Rmd].(JR)
+[Video overview of 09_2_Genomic_features_as_ranges.Rmd](https://youtu.be/rutEVh8WAEY)
 
 
 -*- [09_2_Genomic_features_as_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_2_Genome_features_as_ranges.Rmd)
