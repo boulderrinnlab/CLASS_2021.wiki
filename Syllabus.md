@@ -166,6 +166,8 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
+[Paper from last years class !](https://www.biorxiv.org/content/10.1101/2020.07.21.213603v1)
+
 
 ## February 26: Exploring Data in R part II
 
@@ -180,7 +182,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Class slides](https://www.dropbox.com/s/a8oo6bn2o93jxe2/14_2_slides_dbp_meta_analysis.pdf?dl=0)
 
-Class discussion of Mele and Kelley papers above as spring board to brainstorm analyses for class -- and get used to Meta analyses.
+Class discussion of Mele, Kelley and class papers above as spring board to brainstorm analyses for class -- and get used to Meta analyses.
 
 
 ## March 3: Plotting in R part I.
