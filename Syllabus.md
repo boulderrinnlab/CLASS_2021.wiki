@@ -187,9 +187,9 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 ## March 3: Plotting in R part I.
 
-[Video overview of 11_plotting.Rmd].(JR)
+[Video overview of 11_plotting.Rmd](https://youtu.be/yN3RIj5IJZw)
 
--*- 11_plotting.Rmd
+-*- [11_plotting.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/11_R_plotting_introduciton.Rmd)
 
 
 ## March 5: ExploRing Data in R part III.
