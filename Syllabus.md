@@ -199,9 +199,9 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 -*- [12_Global_clustering_analyses.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/12_gloabal_clustering.Rmd)
 
 
-## March 8: ExploRing Data in R part IV : getting meta
+## March 8: ExploRing Data in R part IV : getting meta with promoter profile plots
 
-[video overview 13]. (MS)
+[video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
 -*- [13_promoter_binding_meta_plots.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/13_metaplots.Rmd)
 
