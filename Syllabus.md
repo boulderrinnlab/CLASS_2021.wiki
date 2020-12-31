@@ -194,10 +194,9 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 ## March 5: ExploRing Data in R part III.
 
-[video overview 12]. (JR)
+[video overview of global clustering](https://youtu.be/PPTsTReg8yg)
 
--*- 12_Global_analyses.Rmd
--clustering etc
+-*- [12_Global_clustering_analyses.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/12_gloabal_clustering.Rmd)
 
 
 ## March 8: ExploRing Data in R part IV : getting meta
