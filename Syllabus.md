@@ -203,8 +203,7 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 [video overview 13]. (MS)
 
--*- 13_meta_plots.Rmd
-- promoter profile plots
+-*- [13_promoter_binding_meta_plots.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/13_metaplots.Rmd)
 
 
 ## March 12: Intuitive statistical principles
