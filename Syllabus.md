@@ -206,35 +206,26 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 -*- [13_promoter_binding_meta_plots.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/13_metaplots.Rmd)
 
 
-## March 12: Intuitive statistical principles
+## March 10: Intuitive Statistics 
 
 [Video overview of intuitive statistical principles].(JR)
 
 [SLides:].(Video overview of intuitive statistical principles)
 
-[Video overview of 13.Rmd].(MS)
--*- 13_Stats_in_feature_overlaps.Rmd
+## March 12: Intro to RNAseq
 
+-*- [14_intro_rnaseq.Rmd].()
 
-## March 15: Plotting in R part II.
--*- 14_practical plots for our studies.Rmd
+## March 15: RNAseq part II
 
+-*- [15_rnaseq_for_real.Rmd].()
 
-## March 17: RNA sequencing intro and analysis
-
-[Video overview Nextflow RNA Seq & where is the data]. ()
-
-[Slides overview Nextflow RNA Seq & where is the data]. ()
-
-[Video overview RNA seq & Differential Expression ]. ()
-
-[Slides overview RNA seq & Differential Expression ]. ()
-
-[Video overview RNAseq_basics.Rmd] .()
--*- 15_RNAseq_basics.Rmd
+## March 17: Differential expression of CRISPR WT vs KO.
+-*- 17_binding_vs_expression.Rmd
 
 ## March 19: Binding versus Expression
--*- 14_binding_vs_expression.Rmd
+-*- 16_binding_vs_expression.Rmd
+
 
 ## March 22: ExploRing Repeat Features 
 -*- 15_repeats.Rmd 
