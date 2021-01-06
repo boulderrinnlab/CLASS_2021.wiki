@@ -208,9 +208,9 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 ## March 10: Intuitive Statistics 
 
-[Video overview of intuitive statistical principles].(JR)
+[Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
 
-[SLides:].(Video overview of intuitive statistical principles)
+[SLides for Intuitive Statistics](https://www.dropbox.com/s/r0yk1hs6an2rgjh/Lecture_Permuation_false_discovery.pdf?dl=0)
 
 ## March 12: Intro to RNAseq
 
