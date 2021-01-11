@@ -214,17 +214,26 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 ## March 12: Intro to RNAseq
 
+[Video overview Intro to RNAseq Pipeline].()
+
 -*- [14_intro_rnaseq.Rmd].()
 
 ## March 15: RNAseq part II
 
+[Video overview Analyzing RNAseq].()
+
 -*- [15_rnaseq_for_real.Rmd].()
 
 ## March 17: Differential expression of CRISPR WT vs KO.
--*- 17_binding_vs_expression.Rmd
+
+[Video overview differential expression].()
+-*- 16_differential_expression.Rmd
 
 ## March 19: Binding versus Expression
--*- 16_binding_vs_expression.Rmd
+
+[Video overview binding versus Expression].()
+
+-*- 17_binding_vs_expression.Rmd
 
 
 ## March 22: ExploRing Repeat Features 
@@ -242,7 +251,7 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 -*- 18_resevoir_compare.Rmd
 
 ## April 2: Reservoir Nascent RNA
--*- 19_resevoir_nascent.Rmd
+-*- 19_resevoir_ProSeq.Rmd
 
 ## April 5: Reservoir Chromatin 
 -*- 20_resevoir_chromatin.Rmd
