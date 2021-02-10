@@ -123,6 +123,13 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## February 12: Visualizing, debugging, exploring new run results.
 
+*** Please read these papers for February 19th class ***
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
+
+[Paper from last years class !](https://www.biorxiv.org/content/10.1101/2020.07.21.213603v1)
 
 
 ## February 15: Exploring the data more in UCSC
@@ -136,7 +143,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ## February 17: Wellness Day
 
-## February 19: Student presentations of data
+## February 19: Student presentations of data & Journal club
 
 ## February 22: Explore larger pre-cooked data set
 
@@ -158,16 +165,6 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 
 -*- [09_2_Genomic_features_as_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/09_2_Genome_features_as_ranges.Rmd)
-
-
-*** Please read these papers for March 3rd class ***
-
-[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
-
-[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
-
-[Paper from last years class !](https://www.biorxiv.org/content/10.1101/2020.07.21.213603v1)
-
 
 ## February 26: Exploring Data in R part II
 
