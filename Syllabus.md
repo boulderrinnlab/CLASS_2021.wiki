@@ -186,7 +186,7 @@ Class discussion of Mele, Kelley and class papers above as spring board to brain
 
 
 
-March 5: Plotting in R part I.
+## March 5: Plotting in R part I.
 
 [Video overview of 11_plotting.Rmd](https://youtu.be/yN3RIj5IJZw)
 
