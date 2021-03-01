@@ -173,7 +173,10 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 -*- [10_our_data_ranges.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/10_our_data_ranges.Rmd)
 
 
-## March 1: What exactly are all of these DBPs?
+## March 1: Regroup and Finish 10
+
+
+## March 3: What exactly are all of these DBPs?
 
 [Class video DNA binding proteins, their motifs and meta-properties](https://youtu.be/_FzdTR57TsI)
 
@@ -182,99 +185,98 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 Class discussion of Mele, Kelley and class papers above as spring board to brainstorm analyses for class -- and get used to Meta analyses.
 
 
-## March 3: Plotting in R part I.
+
+March 5: Plotting in R part I.
 
 [Video overview of 11_plotting.Rmd](https://youtu.be/yN3RIj5IJZw)
 
 -*- [11_plotting.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/11_R_plotting_introduciton.Rmd)
 
 
-## March 5: ExploRing Data in R part III.
+## March 8: ExploRing Data in R part III.
 
 [video overview of global clustering](https://youtu.be/PPTsTReg8yg)
 
 -*- [12_Global_clustering_analyses.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/12_gloabal_clustering.Rmd)
 
 
-## March 8: ExploRing Data in R part IV : getting meta with promoter profile plots
+## March 10: ExploRing Data in R part IV : getting meta with promoter profile plots
 
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
 -*- [13_promoter_binding_meta_plots.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/13_metaplots.Rmd)
 
 
-## March 10: Intuitive Statistics 
+## March 12: Intuitive Statistics 
 
 [Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
 
 [SLides for Intuitive Statistics](https://www.dropbox.com/s/r0yk1hs6an2rgjh/Lecture_Permuation_false_discovery.pdf?dl=0)
 
-## March 12: Intro to RNAseq
+## March 15: Intro to RNAseq
 
 [Video overview Intro to RNAseq Pipeline].()
 
 -*- [14_intro_rnaseq.Rmd].()
 
-## March 15: RNAseq part II
+## March 17: RNAseq part II
 
 [Video overview Analyzing RNAseq].()
 
 -*- [15_rnaseq_for_real.Rmd].()
 
-## March 17: Differential expression of CRISPR WT vs KO.
+## March 19: Differential expression of CRISPR WT vs KO.
 
 [Video overview differential expression].()
 -*- 16_differential_expression.Rmd
 
-## March 19: Binding versus Expression
+## March 22: Binding versus Expression
 
 [Video overview binding versus Expression].()
 
 -*- 17_binding_vs_expression.Rmd
 
 
-## March 22: ExploRing Repeat Features 
+## March 24: ExploRing Repeat Features 
 -*- 15_repeats.Rmd 
 
-## March 24: wellness day 2 (for this class)
+## March 26: wellness day 2 (for this class)
 
-## March 26: Defining reservoirs
+## March 29: Defining reservoirs
 -*- 16_reservoirs.Rmd
 
-## March 29: Reservoir binding properties
+## March 31: Reservoir binding properties
 -*- 17_resevoir_properties.Rmd
 
-## March 31: Reservoir comparison to k562
+## April 2: Reservoir comparison to k562
 -*- 18_resevoir_compare.Rmd
 
-## April 2: Reservoir Nascent RNA
+## April 5: Reservoir Nascent RNA
 -*- 19_resevoir_ProSeq.Rmd
 
-## April 5: Reservoir Chromatin 
+## April 7: Reservoir Chromatin 
 -*- 20_resevoir_chromatin.Rmd
 
-## April 7: Class regroup data presentations -- further analyses -- 
+## April 9: Class regroup data presentations -- further analyses -- 
 
-## April 9: Visualization [lecture ]
+## April 12: Visualization [lecture ]
 - outline figures for paper.
 
-## April 12: Analysis and figures I
+## April 14: Analysis and figures I
 -*- .RMD FREESTYLE
 
-## April 14: Analysis and figures II
+## April 16: Analysis and figures II
 -*- .RMD FREESTYLE
 
-## April 16: Analysis and figures III
+## April 19: Analysis and figures III
 -*- .RMD FREESTYLE
 
-## April 19: Paper writing [ lecture ]
+## April 21: Paper writing [ lecture ]
 -start writing paper with current results
 
-## April 21: Put paper together I
+## April 23: Put paper together I
 
-## April 23: Put paper together II
-
-## April 26: Put paper together III
+## April 26: Put paper together II
 
 ## April 28: Regroup clean up git and finalize paper plans!
 
