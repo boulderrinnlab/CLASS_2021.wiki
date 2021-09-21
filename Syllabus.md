@@ -1,4 +1,4 @@
-### January 15: Class Overview and resources.
+### January 10: Class Overview and resources.
 
 Course Introduction, overview and inquiry based objectives:
 [Introduction lecture Video](https://youtu.be/c8oD-jXWl8g)
@@ -6,37 +6,31 @@ Course Introduction, overview and inquiry based objectives:
 Lecture slides:
 [Introduction lecture slides](https://www.dropbox.com/s/e9og1k8xpnt2xaz/Introduction_lecture.pdf?dl=0)
 
-### January 18: MLK day
+### January 12: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
 
-### January 20: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
-
-### January 22: Welcome to FIJI lecture by Jon and Matt
-
-### January 25: Encode history and access
-
-Part I: Historical overview of ENCODE Video
-
-
+### January 14: Encode history and access
 [Encode Historical overview Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
-
 
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
-
-
 Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
 
+### January 17: No class MLK day
 
-Part III: Let's download data from ENCODE portal!
+### January 19: #!bin_bash_in_data
 
-[Video run through of 01_endode.Rmd](https://www.youtube.com/watch?v=myQ3unhZ09I)
+[Video run through of 02_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
+
+### January 21: Welcome to FIJI lecture by Matt
+
+### JPart I: Historical overview of ENCODE Video
+
+
 
 
 -*- [01_encode.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/01_encode.Rmd)
 
-### January 27: #!bin_bash_in_data
 
-[Video run through of 02_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
 
 -*- [02_bash_in_data.Rmd](https://github.com/boulderrinnlab/CLASS_2021/blob/main/02_bash_in_data.Rmd)
 
