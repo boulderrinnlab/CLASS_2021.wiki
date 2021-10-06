@@ -6,7 +6,11 @@ Course Introduction, overview and inquiry based objectives:
 Lecture slides:
 [Introduction lecture slides](https://www.dropbox.com/s/e9og1k8xpnt2xaz/Introduction_lecture.pdf?dl=0)
 
-### January 12: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
+### January 12: [Download needed software](https://github.com/boulderrinnlab/CLASS_2021/wiki/Resources-to-install-before-class)
+
+See Resources tab in wiki for things to download for next class. 
+
+Class discussion of student current projects, learning goals and objectives.
 
 ### January 14: Encode history and access
 [Encode Historical overview Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
